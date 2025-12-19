@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/plugins/Repetitor">
+    <file>img/ArrierePlanS.png</file>
+    <file>img/dial.png</file>
+    <file>icon.png</file>
+  </qresource>
+</RCC>

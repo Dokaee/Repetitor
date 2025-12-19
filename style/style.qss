@@ -1,0 +1,20 @@
+/* On cache complètement le groove (fond) */
+QDial::groove:horizontal,
+QDial::groove:vertical {
+  background: none;
+  border: none;
+}
+
+/* On utilise knob.png comme handle ; Qt fait pivoter l'image */
+QDial::handle:horizontal,
+QDial::handle:vertical {
+  /* dimensions identiques à votre image, 
+     ou ajustez selon la taille du widget dans Designer */
+  width: 100px;
+  height: 100px;
+  
+  /* centre parfaitement l'image sur la même zone que le groove original */
+  margin: -50px -50px;  
+
+  image: url(:img/dial.png);
+}
